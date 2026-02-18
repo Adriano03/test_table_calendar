@@ -1,16 +1,29 @@
-# test_table_calendar
+# Test Table Calendar
 
-A new Flutter project.
+Projeto de estudo em Flutter utilizando o pacote **table_calendar** para explorar funcionalidades de calendário como:
 
-## Getting Started
+## ✨ Funcionalidades testadas
 
-This project is a starting point for a Flutter application.
+- Seleção de dia único
+- Seleção de intervalo de datas (range)
+- Datas com eventos
+- Datas desabilitadas (reservadas)
+- Datas comemorativas (ex: feriado)
+- Exibição de eventos ao selecionar um dia
+- Customização visual do calendário
 
-A few resources to get you started if this is your first Flutter project:
+## 🧠 Objetivo
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Este projeto foi desenvolvido com o objetivo de:
+- Aprender o funcionamento do pacote `table_calendar`
+- Testar regras de negócio como:
+  - dias indisponíveis
+  - dias com eventos
+  - seleção de intervalo
+- Servir como base para futuros projetos que utilizem calendário
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tecnologias
+
+- Flutter
+- Dart
+- Package: table_calendar
